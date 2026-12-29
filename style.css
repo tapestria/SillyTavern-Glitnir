@@ -1,0 +1,8 @@
+.glitnir-settings .glitnir-hint {
+    color: var(--warning);
+}
+
+.glitnir-settings .glitnir-hint:empty,
+.glitnir-settings .glitnir-status:empty {
+    display: none;
+}

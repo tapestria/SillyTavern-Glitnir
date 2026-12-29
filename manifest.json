@@ -1,0 +1,17 @@
+{
+    "display_name": "Glitnir: RPG Tools",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "tapestria",
+    "version": "0.1.0",
+    "homePage": "https://glitnir.tapestria.quest/",
+    "auto_update": false,
+    "minimum_client_version": "1.20.0",
+    "hooks": {
+        "activate": "onActivate",
+        "clean": "onClean"
+    }
+}
